@@ -1,0 +1,12 @@
+# --- Frontend ---
+flet
+requests
+
+# --- Backend & API ---
+fastapi
+uvicorn
+python-multipart
+
+# --- Database ---
+sqlalchemy
+pymysql
